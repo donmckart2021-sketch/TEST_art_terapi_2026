@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест: культурна реабілітація ветеранів</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            background-color: #081225;
+            background-image: 
+                linear-gradient(rgba(255, 230, 0, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 230, 0, 0.03) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        .yellow-accent {
+            color: #FFE600;
+        }
+        .bg-yellow-accent {
+            background-color: #FFE600;
+        }
+        .border-yellow-accent {
+            border-color: #FFE600;
+        }
+        .blueprint-border {
+            border: 1px solid rgba(255, 230, 0, 0.15);
+        }
+        /* Налаштування прокручування */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0d1e36;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #FFE600;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body class="text-white min-h-screen flex flex-col justify-between selection:bg-yellow-400 selection:text-black">
+
+    <!-- Верхня панель навігації -->
+    <header class="border-b border-yellow-500/20 bg-[#0b1830]/80 backdrop-blur px-6 py-4 sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-3">
+                <div class="h-3 w-3 bg-yellow-accent animate-pulse"></div>
+                <span class="text-xs uppercase tracking-widest text-yellow-accent font-semibold">Інтерактивний онлайн-тест</span>
+            </div>
+            <h1 class="text-sm font-bold tracking-tight text-white/90">
+                Культурна реабілітація та соціокультурні проєкти
+            </h1>
+        </div>
+    </header>
+
+    <!-- Основна робоча область -->
+    <main class="flex-grow flex items-center justify-center p-4 sm:p-8">
+        <div class="max-w-3xl w-full relative blueprint-border bg-[#0b1932]/95 p-6 sm:p-10 rounded shadow-2xl overflow-hidden my-6">
+            
+            <!-- Декоративні куточки у стилі креслення -->
+            <div class="absolute top-0 left-0 w-4 h-4 border-t-2 border-l-2 border-yellow-400/40"></div>
+            <div class="absolute top-0 right-0 w-4 h-4 border-t-2 border-r-2 border-yellow-400/40"></div>
+            <div class="absolute bottom-0 left-0 w-4 h-4 border-b-2 border-l-2 border-yellow-400/40"></div>
+            <div class="absolute bottom-0 right-0 w-4 h-4 border-b-2 border-r-2 border-yellow-400/40"></div>
+
+            <!-- СТАРТОВИЙ ЕКРАН -->
+            <div id="start-screen" class="space-y-8 py-4">
+                <div class="text-center space-y-4">
+                    <div class="inline-block px-3 py-1 bg-yellow-accent/10 border border-yellow-accent/30 text-yellow-accent text-xs font-semibold tracking-wider uppercase rounded-full mb-2">
+                        Оцінка компетенцій та методології
+                    </div>
+                    <h2 class="text-3xl sm:text-5xl font-black uppercase tracking-tight leading-none text-white">
+                        Культурна <br><span class="text-yellow-accent">реабілітація</span>
+                    </h2>
+                    <p class="text-white/70 max-w-lg mx-auto text-sm sm:text-base pt-2">
+                        Інтеграція ветеранів та їхніх сімей через мистецькі і соціокультурні практики. Перевірте, чи володієте ви етичними стандартами та науковими моделями реінтеграції.
+                    </p>
+                </div>
+
+                <!-- Поле введення імені (спрощена ідентифікація без паролів) -->
+                <div class="max-w-md mx-auto space-y-2 border-t border-b border-white/5 py-6">
+                    <label for="user-name" class="block text-xs uppercase tracking-widest text-yellow-accent/80 font-bold text-center">
+                        Введіть ваше ім'я або позивний
+                    </label>
+                    <input type="text" id="user-name" placeholder="Наприклад: Артем або Друг_Калина (необов'язково)" 
+                           class="w-full text-center p-3 rounded bg-[#0d203d] border border-yellow-500/20 text-white placeholder-white/30 text-sm focus:outline-none focus:border-yellow-400/60 transition-colors">
+                </div>
+
+                <!-- Інформаційна сітка -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs tracking-wide text-white/60 py-2">
+                    <div class="flex items-center gap-3">
+                        <span class="text-yellow-accent font-bold text-base">7</span>
+                        <span>Комплексних ситуаційних питань</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="text-yellow-accent font-bold text-base">100%</span>
+                        <span>Відповідність стандартам безбар'єрності</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="text-yellow-accent font-bold text-base">★</span>
+                        <span>Засновано на моделі "Науковець-Митець-Практик"</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="text-yellow-accent font-bold text-base">⇄</span>
+                        <span>Миттєвий розбір складних кейсів</span>
+                    </div>
+                </div>
+
+                <div class="text-center pt-2">
+                    <button onclick="startQuiz()" class="px-8 py-4 bg-yellow-accent hover:bg-yellow-400 text-black font-black uppercase tracking-wider text-sm transition-all duration-300 transform hover:-translate-y-1 hover:shadow-lg hover:shadow-yellow-500/20 w-full sm:w-auto">
+                        Розпочати тестування
+                    </button>
+                    <p class="text-[10px] text-white/40 mt-3 uppercase tracking-widest">спікер: Артем Ловягін &bull; 2026</p>
+                </div>
+            </div>
+
+            <!-- ЕКРАН ПИТАНЬ -->
+            <div id="quiz-screen" class="hidden space-y-6">
+                <!-- Стрічка прогресу -->
+                <div class="flex justify-between items-center border-b border-white/10 pb-4">
+                    <div>
+                        <span class="text-xs text-white/50 uppercase tracking-widest">Питання</span>
+                        <div class="text-lg font-bold text-white"><span id="current-q-num" class="text-yellow-accent">1</span> <span class="text-white/40">/</span> 7</div>
+                    </div>
+                    <div class="w-1/2 bg-[#0e213f] h-2 rounded-full overflow-hidden">
+                        <div id="progress-bar" class="bg-yellow-accent h-full transition-all duration-300" style="width: 14%;"></div>
+                    </div>
+                </div>
+
+                <!-- Текст питання -->
+                <h3 id="question-text" class="text-lg sm:text-xl font-bold leading-relaxed text-white">
+                    Завантаження питання...
+                </h3>
+
+                <!-- Варіанти відповідей -->
+                <div id="options-container" class="space-y-3 pt-2">
+                    <!-- Генерується динамічно -->
+                </div>
+
+                <!-- Блок зворотного зв'язку (обґрунтування) -->
+                <div id="feedback-box" class="hidden p-5 border rounded-lg transition-all duration-300">
+                    <div class="flex items-center gap-3 mb-2">
+                        <div id="feedback-badge" class="px-2 py-1 text-[10px] font-bold uppercase tracking-wider rounded"></div>
+                        <h4 id="feedback-title" class="font-bold text-sm uppercase tracking-wider"></h4>
+                    </div>
+                    <p id="feedback-text" class="text-sm text-white/80 leading-relaxed"></p>
+                </div>
+
+                <!-- Нижня навігація -->
+                <div class="flex justify-between items-center pt-4 border-t border-white/10">
+                    <button id="hint-btn" onclick="showHint()" class="text-xs text-yellow-accent/70 hover:text-yellow-accent underline uppercase tracking-wider font-semibold">
+                        Отримати підказку
+                    </button>
+                    <button id="next-btn" onclick="nextQuestion()" class="hidden px-6 py-3 bg-yellow-accent hover:bg-yellow-400 text-black font-bold uppercase tracking-wider text-xs transition-all duration-300">
+                        Далі &rarr;
+                    </button>
+                </div>
+            </div>
+
+            <!-- ЕКРАН РЕЗУЛЬТАТІВ -->
+            <div id="result-screen" class="hidden text-center space-y-8 py-6">
+                <div class="space-y-3">
+                    <div class="inline-block p-4 bg-yellow-accent/10 border border-yellow-accent/20 rounded-full mb-2">
+                        <svg class="w-12 h-12 text-yellow-accent mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h2 class="text-3xl font-black uppercase tracking-tight">Тестування завершено!</h2>
+                    <p class="text-white/60 text-sm max-w-md mx-auto">
+                        Ви успішно пройшли оцінку знань та методичних підходів до соціокультурної реабілітації ветеранів.
+                    </p>
+                </div>
+
+                <!-- Картка результатів із персональним іменем -->
+                <div class="bg-[#0d1f3d] border border-yellow-500/20 max-w-sm mx-auto p-6 rounded-lg space-y-3">
+                    <div id="user-display-name" class="text-sm font-bold text-white border-b border-white/5 pb-2 uppercase tracking-wider"></div>
+                    <div class="text-xs uppercase tracking-widest text-white/50">Ваш результат</div>
+                    <div class="text-5xl font-black text-yellow-accent">
+                        <span id="final-score">0</span> <span class="text-white/20 text-3xl">/</span> <span class="text-white/60 text-3xl">7</span>
+                    </div>
+                    <div id="result-badge" class="text-xs font-semibold uppercase tracking-wider text-yellow-accent/90 pt-2"></div>
+                </div>
+
+                <!-- Рекомендаційне повідомлення -->
+                <p id="result-message" class="text-sm text-white/80 max-w-lg mx-auto leading-relaxed italic">
+                    Завантаження рекомендацій...
+                </p>
+
+                <!-- Кнопки дій -->
+                <div class="flex flex-col sm:flex-row gap-4 justify-center pt-4">
+                    <button onclick="restartQuiz()" class="px-6 py-3 border border-yellow-accent/50 text-yellow-accent hover:bg-yellow-accent hover:text-black font-bold uppercase tracking-wider text-xs transition-all duration-300">
+                        Спробувати знову
+                    </button>
+                    <button onclick="shareTest()" class="px-6 py-3 bg-yellow-accent hover:bg-yellow-400 text-black font-bold uppercase tracking-wider text-xs transition-all duration-300">
+                        Поділитися тестом
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Модальне вікно для підказок -->
+    <div id="hint-modal" class="hidden fixed inset-0 bg-[#081225]/85 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+        <div class="max-w-md w-full bg-[#0d1f3d] border border-yellow-accent/40 p-6 rounded relative shadow-2xl">
+            <!-- Креслярські куточки -->
+            <div class="absolute top-0 left-0 w-3 h-3 border-t-2 border-l-2 border-yellow-400/40"></div>
+            <div class="absolute top-0 right-0 w-3 h-3 border-t-2 border-r-2 border-yellow-400/40"></div>
+            <div class="absolute bottom-0 left-0 w-3 h-3 border-b-2 border-l-2 border-yellow-400/40"></div>
+            <div class="absolute bottom-0 right-0 w-3 h-3 border-b-2 border-r-2 border-yellow-400/40"></div>
+
+            <div class="flex items-center gap-3 mb-3">
+                <svg class="w-5 h-5 text-yellow-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                </svg>
+                <h4 class="font-bold text-sm uppercase tracking-wider text-yellow-accent">Підказка</h4>
+            </div>
+            <p id="hint-text" class="text-sm text-white/90 leading-relaxed mb-6"></p>
+            <div class="text-right">
+                <button onclick="closeHint()" class="px-4 py-2 bg-yellow-accent hover:bg-yellow-400 text-black font-bold uppercase tracking-wider text-xs transition-all duration-200">
+                    Зрозуміло
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Нижня інформаційна панель -->
+    <footer class="border-t border-white/5 bg-[#050c18] py-6 px-6 text-center text-xs text-white/40 space-y-2">
+        <div class="max-w-4xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+            <p>&copy; 2026 ДОНМЦК. Автор-укладач: Артем Ловягін</p>
+            <div class="flex gap-4">
+                <span class="hover:text-yellow-accent transition-colors duration-200 cursor-pointer">Методичні рекомендації</span>
+                <span>&bull;</span>
+                <span class="hover:text-yellow-accent transition-colors duration-200 cursor-pointer">Безбар'єрність</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Сповіщення про копіювання -->
+    <div id="toast" class="fixed bottom-6 right-6 bg-[#0d1e36] border border-yellow-accent text-white px-4 py-3 rounded shadow-xl text-xs uppercase tracking-wider hidden z-50">
+        Посилання скопійовано у буфер обміну!
+    </div>
+
+    <!-- Логіка тестування -->
+    <script>
+        const questions = [
+            {
+                question: "Яке з наведених комунікаційних формулювань суворо відповідає сучасним етичним стандартам «People-First» та принцимам безбар'єрності?",
+                options: [
+                    { text: "Людина з інвалідністю внаслідок війни", isCorrect: true, rationale: "Абсолютно вірно! Тут реалізовано правило «спочатку людина» (people-first language), де статус інвалідності не є визначальним засудженням чи ярликом особистості." },
+                    { text: "Інвалід війни, що потребує лікування", isCorrect: false, rationale: "Це стигматизуючий термін клінічного (медичного) характеру. Стандарти безбар'єрності вимагають фокусуватися на людині, а не на її статусі чи дефіцитах." },
+                    { text: "Військовий із травматичними нюансами", isCorrect: false, rationale: "Це приклад маскувального слова (евфемізму). Вони викривляють реальність, звучать поблажливо та не поважають реальний досвід людини." },
+                    { text: "Жертва війни з посттравматичним синдромом", isCorrect: false, rationale: "Термін «жертва» формує пасивне сприйняття ветерана та позбавляє його суб'єктності, що суперечить філософії людиноцентричності." }
+                ],
+                hint: "Шукайте формулювання, де спочатку зазначається суб'єкт (людина), а потім її ознака, без використання евфемізмів чи жалю."
+            },
+            {
+                question: "У чому полягає ключова перевага впровадження моделі «Науковець – Митець – Практик» у соціокультурній реабілітації ветеранів?",
+                options: [
+                    { text: "Вона стимулює виключно академічне навчання ветеранів живопису", isCorrect: false, rationale: "Модель спирається на неакадемічні арт-терапевтичні методи, щоб усунути в учасників страх помилки або оцінювання." },
+                    { text: "Вона дозволяє організувати виставки без залучення психологів", isCorrect: false, rationale: "Навпаки, модель вимагає постійної міждисциплінарної роботи митців у тісній синергії з кваліфікованими клінічними психологами." },
+                    { text: "Вона допомагає повністю відмовитися від грантового фінансування", isCorrect: false, rationale: "Модель не фокусується на суто фінансових питаннях, хоча й створює передумови для стабільного бюджетного чи міжнародного фінансування завдяки своїй системності." },
+                    { text: "Вона перетворює мистецтво з дозвілля на науково обґрунтований, доказовий терапевтичний інструмент", isCorrect: true, rationale: "Правильно! Завдяки науковій складовій методики ліцензуються, отримують доказову базу та можуть інтегруватися в державні стандарти реабілітації." }
+                ],
+                hint: "Ця модель поєднує теоретичну психологію, творчість та клінічну реабілітацію для отримання ліцензованих результатів."
+            },
+            {
+                question: "Яка послідовність етапів реалізує правильний перехід ветерана від закритого терапевтичного простору до суспільного діалогу?",
+                options: [
+                    { text: "Внутрішня опора (закритий етап) → Суб'єктне висловлювання (робота з менторами) → Суспільний діалог (публічна презентація)", isCorrect: true, rationale: "Саме так! Спочатку створюється безпечне закрите колі («рівний рівному»), потім досвід структурується в художню форму, і лише тоді ветеран виходить до соціуму як автор своєї історії." },
+                    { text: "Суспільний діалог → Суб'єктне висловлювання → Внутрішня опора", isCorrect: false, rationale: "Це зворотний рух. Вихід на публіку без попередньо сформованої внутрішньої опори та безпеки призводить до ретравматизації." },
+                    { text: "Внутрішня опора → Суспільний діалог → Суб'єктне висловлювання", isCorrect: false, rationale: "Суб'єктне висловлювання має передувати суспільному діалогу, інакше ветерану не буде надано інструментів для якісного представлення свого досвіду." },
+                    { text: "Суб'єктне висловлювання → Внутрішня опора → Суспільний діалог", isCorrect: false, rationale: "Не можна переходити до структурування досвіду та творчого висловлювання до того, як буде сформовано базове почуття безпеки." }
+                ],
+                hint: "Безпека починається з вузького, закритого кола спілкування, а завершується відкритим голосом у публічній сфері."
+            },
+            {
+                question: "Історичні будівлі (наприклад, Музей Ханенків) часто мають охоронний статус пам'яток архітектури, що забороняє перебудову під пандуси. Як методологічно розв'язується питання доступності?",
+                options: [
+                    { text: "Запереченням норм охорони спадщини та радикальним будівництвом ліфтів", isCorrect: false, rationale: "Такий шлях руйнує автентичність культурної спадщини та порушує законодавство про охорону пам'яток." },
+                    { text: "Повним обмеженням доступу для осіб з інвалідністю з міркувань безпеки пам'ятки", isCorrect: false, rationale: "Це дискримінація, що повністю суперечить законам України та правам людини." },
+                    { text: "Впровадженням точкових мобільних рішень (тимчасові пандуси), 3D-турів, VR-програм та адаптацією медіації (інформації) под когнітивні потреби", isCorrect: true, rationale: "Блискуче! Це поєднання принципів універсального дизайну та цифрових альтернатив, які забезпечують інтелектуальний і частковий фізичний доступ без пошкодження пам'ятки." },
+                    { text: "Перенесенням усіх без винятку музейних фондів у нові безбар'єрні приміщення", isCorrect: false, rationale: "Це економічно нереально та нівелює історичний контекст самої пам'ятки архітектури." }
+                ],
+                hint: "Коли фізичне втручання заборонено, використовуються цифрові технології, мобільні конструкції та розумне пристосування інформації."
+            },
+            {
+                question: "Яка головна мета безапеляційного впровадження «сухого закону» під час терапевтичних заїздів (наприклад, у Карпатах)?",
+                options: [
+                    { text: "Мозок учасника має бути в адекватному стані для глибокої когнітивної роботи та інтеграції воєнного досвіду, чому алкоголь прямо перешкоджає", isCorrect: true, rationale: "Правильно! Реабілітація — це робота з власною головою. Алкоголь знецінює терапевтичний процес і блокує відновлення нервової системи." },
+                    { text: "Економія бюджету проєкту на закупівлі алкогольних напоїв", isCorrect: false, rationale: "Цей фактор є неістотним і жодним чином не стосується глибокої реабілітаційної методології." },
+                    { text: "Дотримання релігійних постів та супровід духовенства", isCorrect: false, rationale: "Духовна підтримка є делікатною та суто добровільною, вона не пов'язана із запровадженням загального терапевтичного правила тверезості." },
+                    { text: "Це виключно вимога власників приватних садиб чи готелів", isCorrect: false, rationale: "Правило встановлюється організаторами як обов'язковий медико-психологічний стандарт декомпресії." }
+                ],
+                hint: "Згадайте, що реабілітація — це складна робота мозку із засвоєння нової інформації та саморегуляції."
+            },
+            {
+                question: "Методика «НАСскрізь» у роботі з ветеранами театру базується на синергії чотирьох конкретних напрямів. Які це напрями?",
+                options: [
+                    { text: "Живопис, Скульптура, Музика, Фотографія", isCorrect: false, rationale: "Це класичні напрями арт-терапії та декомпресії, які не є складовими саме театральної методики «НАСскрізь»." },
+                    { text: "Акторство, Вокал, Рух, Команда", isCorrect: true, rationale: "Абсолютно точно! Акторство вчить керувати напругою, вокал знімає тілесні затиски та нормалізує дихання, рух повертає зв'язок тіла та психіки, а команда відтворює модель довірливого мікросуспільства." },
+                    { text: "Арт-терапія, Психологічний кемп, Природотерапія, Сім'я", isCorrect: false, rationale: "Це важливі складники загальної програми реінтеграції, але вони не входять до унікальної структури методики «НАСскрізь»." },
+                    { text: "Теорія, Наукові дослідження, Тексти, Видавництво книг", isCorrect: false, rationale: "Ці компоненти належать до етапу капіталізації та наукового супроводу, а не до сценічної методики." }
+                ],
+                hint: "Ця театральна методика поєднує сценічну гру, роботу з голосом, тілесну експресію та колективну взаємодію."
+            },
+            {
+                question: "Чому соціокультурний супровід ветеранів має базуватися на сімейно-центрованій моделі (наприклад, DoLadu Family Camp)?",
+                options: [
+                    { text: "Щоб залучати дружину та дітей як додатковий безкоштовний медичний персонал для ветерана", isCorrect: false, rationale: "Цей підхід є споживацьким та суперечить ідеї емоційної стабілізації та поваги до суб'єктності кожного члена родини." },
+                    { text: "Це спрощує логістику та організаційні трансфери для партнерів проєкту", isCorrect: false, rationale: "Організація сімейних форматів значно складніша логістично, проте їхня терапевтична цінність є незамінною." },
+                    { text: "Щоб ветеран міг передати свої батьківські обов'язки інструкторам кемпу", isCorrect: false, rationale: "Кемп, навпаки, стимулює проактивну позицію батька та залученість у життя дитини, руйнуючи застарілі гендерні стереотипи." },
+                    { text: "Травматичний досвід війни має глибокі вторинні наслідки для всієї родини, тому зцілення всієї системи є запорукою успішної реінтеграції", isCorrect: true, rationale: "Вірно! Родина — це єдине ціле. Спільна участь допомагає подолати вторинну травматизацію близьких, зміцнити зв'язки та створити нові мирні сенси." }
+                ],
+                hint: "Подумайте про родину як про цілісну екосистему, де кожен її член зазнає впливу бойового стресу."
+            }
+        ];
+
+        let currentQuestionIndex = 0;
+        let score = 0;
+        let answered = false;
+        let userName = "";
+
+        function startQuiz() {
+            // Отримання імені користувача зі стартового екрана
+            const inputVal = document.getElementById('user-name').value.trim();
+            userName = inputVal || "Анонімний користувач";
+
+            document.getElementById('start-screen').classList.add('hidden');
+            document.getElementById('quiz-screen').classList.remove('hidden');
+            loadQuestion();
+        }
+
+        function loadQuestion() {
+            answered = false;
+            document.getElementById('feedback-box').classList.add('hidden');
+            document.getElementById('next-btn').classList.add('hidden');
+            document.getElementById('hint-btn').classList.remove('hidden');
+
+            const q = questions[currentQuestionIndex];
+            
+            // Заповнення номера питання та тексту
+            document.getElementById('current-q-num').innerText = currentQuestionIndex + 1;
+            document.getElementById('question-text').innerText = q.question;
+            
+            // Налаштування стрічки прогресу
+            const progressPercent = ((currentQuestionIndex + 1) / questions.length) * 100;
+            document.getElementById('progress-bar').style.width = `${progressPercent}%`;
+
+            // Побудова списку відповідей
+            const container = document.getElementById('options-container');
+            container.innerHTML = '';
+
+            q.options.forEach((opt, idx) => {
+                const btn = document.createElement('button');
+                btn.className = "w-full text-left p-4 rounded border border-white/10 bg-[#0c1c36] hover:bg-[#11274c] hover:border-yellow-400/50 transition-all duration-200 text-sm leading-relaxed flex justify-between items-center group relative overflow-hidden";
+                btn.innerHTML = `
+                    <span class="pr-4 z-10">${opt.text}</span>
+                    <span class="h-5 w-5 rounded-full border border-white/20 flex items-center justify-center text-xs text-transparent group-hover:border-yellow-400/50 z-10 transition-colors">&bull;</span>
+                `;
+                btn.onclick = () => selectOption(idx, btn);
+                container.appendChild(btn);
+            });
+        }
+
+        function selectOption(selectedIdx, btnElement) {
+            if (answered) return;
+            answered = true;
+
+            const q = questions[currentQuestionIndex];
+            const selectedOpt = q.options[selectedIdx];
+            const isCorrect = selectedOpt.isCorrect;
+
+            if (isCorrect) {
+                score++;
+            }
+
+            // Підсвічування обраних та правильних відповідей
+            const buttons = document.getElementById('options-container').children;
+            q.options.forEach((opt, idx) => {
+                const btn = buttons[idx];
+                btn.onclick = null; // відключаємо подальші кліки
+                const indicator = btn.querySelector('span:last-child');
+
+                if (opt.isCorrect) {
+                    btn.className = "w-full text-left p-4 rounded border border-emerald-500/50 bg-emerald-950/20 text-sm leading-relaxed flex justify-between items-center";
+                    indicator.className = "h-5 w-5 rounded-full bg-emerald-500 flex items-center justify-center text-xs text-black font-bold flex items-center justify-center";
+                    indicator.innerHTML = `<svg class="w-3 h-3 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>`;
+                } else if (idx === selectedIdx) {
+                    btn.className = "w-full text-left p-4 rounded border border-rose-500/50 bg-rose-950/20 text-sm leading-relaxed flex justify-between items-center";
+                    indicator.className = "h-5 w-5 rounded-full bg-rose-500 flex items-center justify-center text-xs text-white font-bold flex items-center justify-center";
+                    indicator.innerHTML = `<svg class="w-3 h-3 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M6 18L18 6M6 6l12 12"></path></svg>`;
+                } else {
+                    btn.className = "w-full text-left p-4 rounded border border-white/5 bg-[#081225]/50 text-white/40 text-sm leading-relaxed flex justify-between items-center";
+                    indicator.className = "h-5 w-5 rounded-full border border-white/10 flex items-center justify-center text-xs text-transparent";
+                }
+            });
+
+            // Відображення розбору кейсу
+            const feedbackBox = document.getElementById('feedback-box');
+            const badge = document.getElementById('feedback-badge');
+            const title = document.getElementById('feedback-title');
+            const text = document.getElementById('feedback-text');
+
+            feedbackBox.classList.remove('hidden');
+            text.innerText = selectedOpt.rationale;
+
+            if (isCorrect) {
+                feedbackBox.className = "p-5 border border-emerald-500/30 bg-emerald-950/10 rounded-lg transition-all duration-300";
+                badge.className = "px-2 py-1 text-[10px] font-bold uppercase tracking-wider rounded bg-emerald-500/20 text-emerald-400";
+                badge.innerText = "Успішно";
+                title.innerText = "Правильно!";
+                title.className = "font-bold text-sm uppercase tracking-wider text-emerald-400";
+            } else {
+                feedbackBox.className = "p-5 border border-rose-500/30 bg-rose-950/10 rounded-lg transition-all duration-300";
+                badge.className = "px-2 py-1 text-[10px] font-bold uppercase tracking-wider rounded bg-rose-500/20 text-rose-400";
+                badge.innerText = "Помилка";
+                title.innerText = "Не зовсім так";
+                title.className = "font-bold text-sm uppercase tracking-wider text-rose-400";
+            }
+
+            document.getElementById('hint-btn').classList.add('hidden');
+            document.getElementById('next-btn').classList.remove('hidden');
+        }
+
+        function showHint() {
+            const q = questions[currentQuestionIndex];
+            document.getElementById('hint-text').innerText = q.hint;
+            document.getElementById('hint-modal').classList.remove('hidden');
+        }
+
+        function closeHint() {
+            document.getElementById('hint-modal').classList.add('hidden');
+        }
+
+        function nextQuestion() {
+            currentQuestionIndex++;
+            if (currentQuestionIndex < questions.length) {
+                loadQuestion();
+            } else {
+                showResults();
+            }
+        }
+
+        function showResults() {
+            document.getElementById('quiz-screen').classList.add('hidden');
+            document.getElementById('result-screen').classList.remove('hidden');
+            document.getElementById('final-score').innerText = score;
+            
+            // Відображення імені користувача на фінальному екрані результатів
+            document.getElementById('user-display-name').innerText = `Користувач: ${userName}`;
+
+            const badge = document.getElementById('result-badge');
+            const msg = document.getElementById('result-message');
+
+            if (score === 7) {
+                badge.innerText = "Експерт з безбар'єрності та реінтеграції";
+                msg.innerText = "«Видатний результат! Ви бездоганно володієте термінологією, безбар'єрними стандартами та інноваційними соціокультурними моделями. Ваші знання повністю готові до практичного впровадження у громадах!»";
+            } else if (score >= 5) {
+                badge.innerText = "Практик креативних індустрій";
+                msg.innerText = "«Чудовий рівень підготовки! Ви добре розумієте основи людиноцентричності та методологію моделі 'Науковець-Митець-Практик'. Кілька нюансів щодо інклюзії історичних будівель або закритих етапів реінтеграції допоможуть вам досягти абсолюту.»";
+            } else {
+                badge.innerText = "Активний слухач";
+                msg.innerText = "«Дякуємо за проходження! Базові етичні засади вам зрозумілі, проте рекомендуємо детальніше ознайомитися з посібником Артема Ловягіна 'Створення інтеграційних проєктів для ветеранів' для глибшого опанування системних підходів.»";
+            }
+        }
+
+        function restartQuiz() {
+            currentQuestionIndex = 0;
+            score = 0;
+            document.getElementById('result-screen').classList.add('hidden');
+            document.getElementById('start-screen').classList.remove('hidden');
+            document.getElementById('user-name').value = ""; // скидання імені
+        }
+
+        function shareTest() {
+            const url = window.location.href;
+            
+            // Створюємо тимчасовий елемент для копіювання за методом document.execCommand('copy')
+            const el = document.createElement('textarea');
+            el.value = url;
+            el.setAttribute('readonly', '');
+            el.style.position = 'absolute';
+            el.style.left = '-9999px';
+            document.body.appendChild(el);
+            
+            el.select();
+            el.setSelectionRange(0, 99999); // Сумісність з мобільними iOS/Android пристроями
+            
+            try {
+                const successful = document.execCommand('copy');
+                if (successful) {
+                    const toast = document.getElementById('toast');
+                    toast.classList.remove('hidden');
+                    setTimeout(() => {
+                        toast.classList.add('hidden');
+                    }, 3000);
+                } else {
+                    console.error('Не вдалося виконати команду копіювання');
+                }
+            } catch (err) {
+                console.error('Помилка копіювання через буфер: ', err);
+            }
+            
+            document.body.removeChild(el);
+        }
+    </script>
+</body>
+</html>
